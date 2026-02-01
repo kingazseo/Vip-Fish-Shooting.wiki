@@ -1,6 +1,6 @@
 In today's online gaming world, the Vip Fish Shooting game portal is becoming one of the favorite destinations for players thanks to its lively, attractive and challenging fish shooting experiences.
 
-With realistic 3D graphics, vivid sound, diverse boss system and unique features,  Vip Fish Shooting promises to bring players wonderful moments of relaxation and entertainment. Join [[(https://net88hv.com/)](https://net88hv.com/)] to find out details through the following article!
+With realistic 3D graphics, vivid sound, diverse boss system and unique features,  Vip Fish Shooting promises to bring players wonderful moments of relaxation and entertainment. Join [[(https://net88hv.com/)]https://net88hv.com/] to find out details through the following article!
 
 Introducing the Vip Fish Shooting game portal
 
